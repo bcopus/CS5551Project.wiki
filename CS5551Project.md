@@ -1,1 +1,0 @@
-For Increment #1 please see page Increment 1 Artifacts.
