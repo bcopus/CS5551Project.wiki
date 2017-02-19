@@ -10,3 +10,5 @@ Screenshots for Increment #1
 
 [Datafill for backend](https://github.com/bcopus/CS5551Project/blob/master/Source/datafill.sql)
 
+[Schema for backend](https://github.com/bcopus/CS5551Project/blob/master/Source/schema.sql)
+
