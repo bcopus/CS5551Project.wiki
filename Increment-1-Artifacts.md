@@ -12,3 +12,5 @@ Screenshots for Increment #1
 
 [Schema for backend](https://github.com/bcopus/CS5551Project/blob/master/Source/schema.sql)
 
+[INCREMENT 1 DOCUMENT](https://github.com/bcopus/CS5551Project/blob/master/Documents/Project%20Plan%20and%20First%20Increment.pdf)
+
