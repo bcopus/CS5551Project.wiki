@@ -1,1 +1,5 @@
 This page contains screen shots from Increment 2.  Basic interface is created.
+
+![](https://github.com/bcopus/CS5551Project/blob/master/Documents/Capture1.PNG)
+
+[Screen Shot 1](https://github.com/bcopus/CS5551Project/blob/master/Documents/Capture1.PNG)
